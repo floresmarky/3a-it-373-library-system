@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24212d"/><stop offset="1" stop-color="#090f19"/></linearGradient><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24L24 0" stroke="#c28b55" stroke-opacity=".07"/></pattern></defs>
+<rect width="600" height="900" fill="url(#g)"/><rect x="22" y="22" width="556" height="856" rx="4" fill="url(#p)" stroke="#c28b55" stroke-width="2"/>
+<path d="M48 48H552V852H48Z" fill="none" stroke="#c28b55" stroke-opacity=".45"/>
+<text x="300" y="105" text-anchor="middle" fill="#c28b55" font-family="Georgia,serif" font-size="17" letter-spacing="5">LIBRARYHUB CLASSICS</text>
+<circle cx="300" cy="330" r="112" fill="none" stroke="#c28b55" stroke-width="3"/><circle cx="300" cy="330" r="82" fill="none" stroke="#c28b55" stroke-width="1.5"/><circle cx="300" cy="330" r="12" fill="#c28b55"/>
+<path d="M115 485H485" stroke="#c28b55" stroke-width="1" opacity=".7"/>
+<g fill="#f5e8d6" font-family="Georgia,serif" font-size="31" font-weight="bold"><text x="300" y="535" text-anchor="middle" class="title">The Adventures of</text><text x="300" y="578" text-anchor="middle" class="title">Sherlock Holmes</text></g>
+<text x="300" y="760" text-anchor="middle" fill="#c28b55" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">MYSTERY &amp; SUSPENSE</text>
+<text x="300" y="815" text-anchor="middle" fill="#f5e8d6" opacity=".65" font-family="Georgia,serif" font-size="14">A BOOK TO DISCOVER</text>
+</svg>

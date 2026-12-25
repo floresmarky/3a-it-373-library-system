@@ -7,12 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Book extends Model
 {
-    use HasFactory;          // Laravel wrote this line - keep it
-
-    protected $fillable = ['title', 'author', 'year', 'cover', 'category_id'];
-
-    public function category()
-    {
-        return $this->belongsTo(Category::class);
-    }
+    use HasFactory;
+    protected $fillable = ['title', 'author', 'year', 'cover', 'category_id', 'isbn', 'publisher', 'total_copies', 'available_copies'];
+    public function category() { return $this->belongsTo(Category::class); }
+    public function loans() { return $this->hasMany(Loan::class); }
 }

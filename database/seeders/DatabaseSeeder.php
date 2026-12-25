@@ -3,34 +3,23 @@
 namespace Database\Seeders;
 
 use App\Models\User;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-use App\Models\Book;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
-    use WithoutModelEvents;
-
-    /**
-     * Seed the application's database.
-     */
     public function run(): void
     {
-        // User::factory(10)->create();
+        User::firstOrCreate(
+            ['email' => 'admin@example.com'],
+            ['name' => 'Library Administrator', 'role' => 'admin', 'password' => Hash::make('password')]
+        );
 
-        User::factory()->create([
-            'name' => 'Admin Tester',
-            'email' => 'admin@example.com',
-            'role' => 'admin',
-        ]);
-        User::factory()->create([
-            'name' => 'Staff Tester',
-            'email' => 'staff@example.com',
-            'role' => 'staff',
-        ]);
-
+        User::firstOrCreate(
+            ['email' => 'staff@example.com'],
+            ['name' => 'Library Staff', 'role' => 'staff', 'password' => Hash::make('password')]
+        );
 
         $this->call([CategorySeeder::class, BookSeeder::class]);
-        Book::factory()->count(50)->create();
     }
 }
